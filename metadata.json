@@ -1,0 +1,8 @@
+{
+  "name": "Smart Personal Expense Tracker",
+  "description": "Smart personal expense tracker with dashboard, transaction ledger, savings goals, bill reminders, and financial tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
